@@ -128,10 +128,10 @@
       "version": "6.4.2"
     },
     "portfolio": {
-      "version": "0.90.0",
-      "gitref": "refs/tags/0.90.0",
-      "url": "https://github.com/portfolio-performance/portfolio/releases/tag/0.90.0",
-      "creation_time": "2026-11-01T15:53:23Z"
+      "version": "0.91.0",
+      "gitref": "refs/tags/0.91.0",
+      "url": "https://github.com/portfolio-performance/portfolio/releases/tag/0.91.0",
+      "creation_time": "2026-12-06T20:28:48Z"
     },
     "pycrc": {
       "version": "v0.12.0",
