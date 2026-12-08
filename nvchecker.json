@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "applecommander": {
-      "version": "15.2",
-      "gitref": "refs/tags/15.2",
-      "url": "https://github.com/AppleCommander/AppleCommander/releases/tag/15.2",
-      "creation_time": "2026-11-05T18:11:26Z"
+      "version": "16.0",
+      "gitref": "refs/tags/16.0",
+      "url": "https://github.com/AppleCommander/AppleCommander/releases/tag/16.0",
+      "creation_time": "2026-12-05T00:09:15Z"
     },
     "archlinux-java-run": {
       "version": "v12",
