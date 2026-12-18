@@ -186,7 +186,7 @@ use_latest_release = true
 [siril]
 source = "regex"
 url = "https://siril.org/download/"
-regex = "Download SIRIL version (.+) released on"
+regex = "Download SIRIL version (.+)</span>"
 
 [ssllabs-scan]
 source = "github"
